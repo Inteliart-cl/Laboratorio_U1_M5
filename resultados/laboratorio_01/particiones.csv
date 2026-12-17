@@ -1,0 +1,4 @@
+particion,total,abandono_0,abandono_1
+entrenamiento,1800,1039,761
+validacion,600,346,254
+prueba,600,346,254

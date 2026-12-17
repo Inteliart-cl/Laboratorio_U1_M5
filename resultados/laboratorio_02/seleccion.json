@@ -1,0 +1,10 @@
+{
+  "modelo": "C",
+  "criterio": "F1 de validación",
+  "f1_validacion": 0.845691382765531,
+  "umbral": 0.5,
+  "semilla": 42,
+  "epocas": 50,
+  "lote": 32,
+  "backend": "numpy"
+}
